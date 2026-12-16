@@ -2,7 +2,7 @@
 
 Bring Figma and supported Illustrator designs into Adobe After Effects as editable layers, organized precomps, raster assets, or a visual reference.
 
-## Install AEShiper 1.13.0
+## Install AEShiper 1.13.1
 
 Bring supported Figma Motion animations into After Effects as editable layers and keyframes. Separate update notices identify the Figma plugin and the After Effects companion.
 
@@ -13,7 +13,15 @@ Get the [AEShiper Figma plugin](https://www.figma.com/community/plugin/167801750
 
 Save your AE project and quit After Effects, Illustrator and Blender before installing. The installer places the AEShiper companion, Illustrator panel, AEShiper Glass, AEShiper Paste and the Blender extension together. Restart AE and open **Window > Extensions > AEShiper** to activate or manage your license. Users updating from a ZXP installation should use the platform installer; they do not need a separate ZXP step.
 
-## New in 1.13.0
+## New in 1.13.1
+
+- Update the desktop companion on each computer to keep activation and renewal working as AEShiper moves to its own licensing address. Your existing key stays the same.
+- Large Image Tile fills now use an editable precomposition when they would exceed the Motion Tile limit.
+- Editable text can recover when After Effects fails to copy a text template. Mixed-style text handles Windows line breaks more reliably.
+
+The Figma Community plugin remains at 1.13.0.
+
+## Previously in 1.13.0
 
 - Editable AEShiper Glass supports higher Frost and Depth values from Figma, including on designs shipped at larger scales.
 - Heavily frosted painted surfaces retain stronger directional highlights.
