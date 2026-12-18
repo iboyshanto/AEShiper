@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "product": "AEShiper",
   "status": "stable",
-  "latestVersion": "1.13.1",
-  "releaseUrl": "https://github.com/iboyshanto/AEShiper/releases/tag/v1.13.1",
+  "latestVersion": "1.13.2",
+  "releaseUrl": "https://github.com/iboyshanto/AEShiper/releases/tag/v1.13.2",
   "ae": {
-    "version": "1.13.1",
-    "downloadUrl": "https://github.com/iboyshanto/AEShiper/releases/tag/v1.13.1",
+    "version": "1.13.2",
+    "downloadUrl": "https://github.com/iboyshanto/AEShiper/releases/tag/v1.13.2",
     "installers": {
       "mac": {
-        "url": "https://github.com/iboyshanto/AEShiper/releases/download/v1.13.1/AEShiper-v1.13.1.pkg",
-        "size": 843645,
-        "sha256": "102f795bba37fa5ccd93df15c26c90d5ecfe994a06d9e8ac5c88e74b647378ba"
+        "url": "https://github.com/iboyshanto/AEShiper/releases/download/v1.13.2/AEShiper-v1.13.2.pkg",
+        "size": 844392,
+        "sha256": "1bb5273866fbc3fb32bc39079cf1a26e411e3cdf2449027d4b7594af1a2fd51a"
       },
       "macDmg": {
-        "url": "https://github.com/iboyshanto/AEShiper/releases/download/v1.13.1/AEShiper-v1.13.1-macOS.dmg",
-        "size": 1506550,
-        "sha256": "08b3bbfc5923e0849385195c800c75393b8ba887e68c22293d48652db672ffac"
+        "url": "https://github.com/iboyshanto/AEShiper/releases/download/v1.13.2/AEShiper-v1.13.2-macOS.dmg",
+        "size": 1507277,
+        "sha256": "59daf378e98041e58963775bda067c989bd2ff21add817c347ad1edc0e6d3f52"
       },
       "windowsX64": {
-        "url": "https://github.com/iboyshanto/AEShiper/releases/download/v1.13.1/AEShiper-v1.13.1-Windows-x64.exe",
-        "size": 1868215,
-        "sha256": "0e819fc41c4316ee4d63ca4f8a319527d836d7f4d342811f994e3e325a338f91"
+        "url": "https://github.com/iboyshanto/AEShiper/releases/download/v1.13.2/AEShiper-v1.13.2-Windows-x64.exe",
+        "size": 1869754,
+        "sha256": "2f16291d1955f942c8b7fdf0a1cde25f129b27c28bfd76bfe4140fe9f154bcd9"
       }
     }
   },
@@ -31,11 +31,11 @@
     "communityUrl": "https://www.figma.com/community/plugin/1678017504586586252/aeshiper"
   },
   "illustrator": {
-    "version": "1.13.1",
+    "version": "1.13.2",
     "platforms": [
       "mac",
       "windows-x64"
     ]
   },
-  "publishedAt": "2026-12-16T07:58:44Z"
+  "publishedAt": "2026-12-18T08:07:52Z"
 }
