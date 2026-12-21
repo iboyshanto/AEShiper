@@ -2,7 +2,7 @@
 
 Bring Figma and supported Illustrator designs into Adobe After Effects as editable layers, organized precomps, raster assets, or a visual reference.
 
-## Install AEShiper 1.13.1
+## Install AEShiper 1.13.3
 
 Bring supported Figma Motion animations into After Effects as editable layers and keyframes. Separate update notices identify the Figma plugin and the After Effects companion.
 
@@ -13,7 +13,12 @@ Get the [AEShiper Figma plugin](https://www.figma.com/community/plugin/167801750
 
 Save your AE project and quit After Effects, Illustrator and Blender before installing. The installer places the AEShiper companion, Illustrator panel, AEShiper Glass and the Blender extension together. Restart AE and open **Window > Extensions > AEShiper** to activate or manage your license. Users updating from a ZXP installation should use the platform installer; they do not need a separate ZXP step.
 
-## New in 1.13.1
+## New in 1.13.3
+
+- AEShiper 1.13.3 preserves editable diamond gradients and rounded image corners when shipping from Figma.
+- The 1.13.3 installers retire the separate AEShiper Paste adapter on upgrade. Native After Effects Paste and Illustrator transfer are still available.
+
+## Previously in 1.13.1
 
 - Update the desktop companion on each computer to keep activation and renewal working as AEShiper moves to its own licensing address. Your existing key stays the same.
 - Large Image Tile fills now use an editable precomposition when they would exceed the Motion Tile limit.
@@ -59,10 +64,8 @@ Complex paint/effect combinations and media paints retain documented limitations
 
 - Improved glass edges, inner shadows and clipping in editable shipments.
 - More stable Texture approximation: contained surfaces and no frame-to-frame procedural Noise flicker in the tested scene.
-- AEShiper 1.13.3 preserves editable diamond gradients and rounded image corners when shipping from Figma.
-- The 1.13.3 installers retire the separate AEShiper Paste adapter on upgrade. Native After Effects Paste and Illustrator transfer are still available.
 
-See the [visual update overview](https://aeshiper.com/#new) and [copy-and-paste examples](https://aeshiper.com/#paste). These are illustrated workflows, not a pixel-exact promise for every Figma effect.
+See the [visual update overview](https://aeshiper.com/#new). These are illustrated workflows, not a pixel-exact promise for every Figma effect.
 
 ## License and privacy
 
