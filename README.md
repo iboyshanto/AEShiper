@@ -11,7 +11,7 @@ Get the [AEShiper Figma plugin](https://www.figma.com/community/plugin/167801750
 - **macOS:** save your project, fully quit After Effects, Illustrator and Blender, then open the DMG and run the included PKG. If the installer reports that AE is running, quit AE and reopen the PKG. This installer is not Apple Developer ID signed or notarized, so macOS may require per-item approval in Privacy & Security.
 - **Windows x64:** run the Windows x64 EXE. It is currently unsigned, so Windows SmartScreen may show an unrecognized-app warning. A Windows ARM64 installer is still being tested and is not part of this stable release.
 
-Save your AE project and quit After Effects, Illustrator and Blender before installing. The installer places the AEShiper companion, Illustrator panel, AEShiper Glass, AEShiper Paste and the Blender extension together. Restart AE and open **Window > Extensions > AEShiper** to activate or manage your license. Users updating from a ZXP installation should use the platform installer; they do not need a separate ZXP step.
+Save your AE project and quit After Effects, Illustrator and Blender before installing. The installer places the AEShiper companion, Illustrator panel, AEShiper Glass and the Blender extension together. Restart AE and open **Window > Extensions > AEShiper** to activate or manage your license. Users updating from a ZXP installation should use the platform installer; they do not need a separate ZXP step.
 
 ## New in 1.13.1
 
@@ -59,8 +59,8 @@ Complex paint/effect combinations and media paints retain documented limitations
 
 - Improved glass edges, inner shadows and clipping in editable shipments.
 - More stable Texture approximation: contained surfaces and no frame-to-frame procedural Noise flicker in the tested scene.
-- AEShiper Paste imports copied images, self-contained SVG, supported media files and GIF/SVG links into AE. Media and codec support depends on the installed AE version; SVG-to-shapes is available where supported.
-- Native installers include the companion and its Glass/Paste components in one download.
+- AEShiper 1.13.3 preserves editable diamond gradients and rounded image corners when shipping from Figma.
+- The 1.13.3 installers retire the separate AEShiper Paste adapter on upgrade. Native After Effects Paste and Illustrator transfer are still available.
 
 See the [visual update overview](https://aeshiper.com/#new) and [copy-and-paste examples](https://aeshiper.com/#paste). These are illustrated workflows, not a pixel-exact promise for every Figma effect.
 
