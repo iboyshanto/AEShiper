@@ -2,7 +2,7 @@
 
 Bring Figma and supported Illustrator designs into Adobe After Effects as editable layers, organized precomps, raster assets, or a visual reference.
 
-## Install AEShiper 1.13.3
+## Install AEShiper 1.13.4
 
 Bring supported Figma Motion animations into After Effects as editable layers and keyframes. Separate update notices identify the Figma plugin and the After Effects companion.
 
@@ -13,7 +13,12 @@ Get the [AEShiper Figma plugin](https://www.figma.com/community/plugin/167801750
 
 Save your AE project and quit After Effects, Illustrator and Blender before installing. The installer places the AEShiper companion, Illustrator panel, AEShiper Glass and the Blender extension together. Restart AE and open **Window > Extensions > AEShiper** to activate or manage your license. Users updating from a ZXP installation should use the platform installer; they do not need a separate ZXP step.
 
-## New in 1.13.3
+## New in 1.13.4
+
+- Cropped Figma images use native After Effects transforms when those controls can reproduce the crop. Crop mattes are preserved, and Corner Pin remains available for warps.
+- Update the desktop companion only; the existing Figma Community plugin works with this release.
+
+## Previously in 1.13.3
 
 - AEShiper 1.13.3 preserves editable diamond gradients and rounded image corners when shipping from Figma.
 - The 1.13.3 installers retire the separate AEShiper Paste adapter on upgrade. Native After Effects Paste and Illustrator transfer are still available.
